@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "contato_camara": "camara@camaranatividade.sp.gov.br",
+    "telefone": "(12) 3677-1111"
+  },
+  "vereadores": [
+    {
+      "nome": "Alan Alves Monteiro",
+      "partido": "UNIÃO BRASIL",
+      "email": null
+    },
+    {
+      "nome": "Antenor José Teixeira",
+      "partido": "PL",
+      "email": null
+    },
+    {
+      "nome": "Ernani José Menecucci",
+      "partido": "UNIÃO BRASIL",
+      "email": null
+    },
+    {
+      "nome": "Everson Cristian da Silva",
+      "partido": "PL",
+      "email": "xuxinha@camaranatividade.sp.gov.br"
+    },
+    {
+      "nome": "Gean Max Natalino Moura de Souza",
+      "partido": "REPUBLICANOS",
+      "email": null
+    },
+    {
+      "nome": "Jhonata Ricardo de Santana",
+      "partido": "PL",
+      "email": null
+    },
+    {
+      "nome": "Jorge Claudionei dos Santos",
+      "partido": "PSDB",
+      "email": null
+    },
+    {
+      "nome": "José Aparecido dos Santos",
+      "partido": "REPUBLICANOS",
+      "email": null
+    },
+    {
+      "nome": "Luiz Henrique de Souza",
+      "partido": "PSDB",
+      "email": null
+    }
+  ]
+}

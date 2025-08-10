@@ -1,0 +1,31 @@
+{
+  "updated": "2025-08-10T18:29:07.830887Z",
+  "sources": [
+    {
+      "name": "Câmara de Natividade da Serra",
+      "type": "rss",
+      "url": "https://www.camaranatividade.sp.gov.br/jsonweb/web-rss.php"
+    },
+    {
+      "name": "Prefeitura de Natividade da Serra",
+      "type": "html",
+      "url": "https://www.natividadedaserra.sp.gov.br/category/noticias/"
+    },
+    {
+      "name": "Prefeitura de São Luiz do Paraitinga",
+      "type": "html",
+      "url": "https://www.saoluizdoparaitinga.sp.gov.br/noticias"
+    },
+    {
+      "name": "Prefeitura de Lagoinha",
+      "type": "html",
+      "url": "https://www.lagoinha.sp.gov.br/portal/noticias"
+    },
+    {
+      "name": "Prefeitura de Redenção da Serra",
+      "type": "html",
+      "url": "https://www.redencaodaserra.sp.gov.br/noticias"
+    }
+  ],
+  "items": []
+}

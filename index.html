@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1424">
+  <title>Sentinela Nativense</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="apple-touch-icon" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="env.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <img src="assets/hero.jpg" alt="" class="hero-bg">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <img src="assets/logo.png" class="logo" alt="Sentinela">
+      <h1>Sentinela Nativense</h1>
+      <p>Transparência hiperlocal. Aprenda, acompanhe e cobre.</p>
+      <button id="installBtn" class="btn-primary">Instalar</button>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <button data-tab="news" class="active">Notícias</button>
+    <button data-tab="agente">Agente (Explica)</button>
+    <button data-tab="camara">Sessão da Câmara</button>
+    <button data-tab="cobre">Cobre seu Vereador</button>
+    <button data-tab="ajustes">Ajustes</button>
+  </nav>
+
+  <main>
+    <section id="news" class="tab active">
+      <div class="section-title">
+        <h2>Central de Notícias</h2>
+        <div class="filters">
+          <select id="cidadeFiltro">
+            <option value="todas" selected>Todos os municípios</option>
+            <option value="Natividade da Serra">Natividade da Serra</option>
+            <option value="São Luiz do Paraitinga">São Luiz do Paraitinga</option>
+            <option value="Lagoinha">Lagoinha</option>
+            <option value="Redenção da Serra">Redenção da Serra</option>
+            <option value="Câmara de Natividade da Serra">Câmara de Natividade da Serra</option>
+          </select>
+          <button id="atualizarNoticias" class="btn">Atualizar</button>
+        </div>
+      </div>
+      <div id="newsList" class="grid"></div>
+      <p class="muted small">Fontes oficiais e confiáveis; o coletor roda a cada 12h por GitHub Actions.</p>
+    </section>
+
+    <section id="agente" class="tab">
+      <div class="section-title with-avatar">
+        <img src="assets/avatar.png" class="avatar" alt="Avatar">
+        <div>
+          <h2>Agente Sentinela</h2>
+          <p class="muted small">Serviços da Prefeitura e noções cívicas. Pergunte em linguagem simples.</p>
+        </div>
+      </div>
+      <div class="agent">
+        <div id="chat" class="chat">
+          <div class="msg bot">
+            <img src="assets/avatar.png" alt="">
+            <div>
+              <p><b>Olá!</b> Sou o Agente Sentinela. Posso ajudar com serviços da Prefeitura e dúvidas como <i>“Vereador pode criar lei?”</i>.</p>
+              <p class="muted small">Dica: clique em um atalho abaixo ou digite sua pergunta.</p>
+            </div>
+          </div>
+        </div>
+        <div class="chips" id="chips"></div>
+        <form id="askForm" class="ask">
+          <input name="q" placeholder="Ex.: Agendar consulta na UBS Central" autocomplete="off"/>
+          <button class="btn-primary" type="submit">Perguntar</button>
+        </form>
+        <p class="muted small">É um guia informativo. Confirme horários e documentos antes de se deslocar.</p>
+      </div>
+    </section>
+
+    <section id="camara" class="tab">
+      <h2>Sessão da Câmara</h2>
+      <div id="pautas" class="grid"></div>
+      <p class="muted small">Após cada sessão, registre os resultados em <code>data/pautas.json</code> ou adicione o link da ata.</p>
+    </section>
+
+    <section id="cobre" class="tab">
+      <div class="section-title with-avatar">
+        <img src="assets/avatar.png" class="avatar" alt="Avatar" />
+        <div>
+          <h2>Cobre seu Vereador</h2>
+          <p class="muted">Fale direto com quem te representa. Transparência e respeito.</p>
+        </div>
+      </div>
+      <div id="vereadores" class="cards"></div>
+      <dialog id="contatoDialog">
+        <form id="contatoForm" method="dialog">
+          <h3>Escrever para <span id="destNome"></span></h3>
+          <label>Seu nome<input required name="nome"/></label>
+          <label>Seu e-mail<input required name="email" type="email"/></label>
+          <label>Assunto<input required name="assunto"/></label>
+          <label>Mensagem<textarea required name="mensagem" rows="6"></textarea></label>
+          <div class="row">
+            <button type="button" id="cancelar" class="btn">Cancelar</button>
+            <button type="submit" class="btn-primary">Enviar</button>
+          </div>
+          <p class="muted small">Você receberá cópia por e-mail. Não armazenamos o conteúdo.</p>
+        </form>
+      </dialog>
+    </section>
+
+    <section id="ajustes" class="tab">
+      <h2>Ajustes</h2>
+      <label class="switch">
+        <input type="checkbox" id="darkToggle" checked />
+        <span>Modo escuro</span>
+      </label>
+      <p class="muted small">Para ativar o **Agente remoto**, edite <code>env.js</code> e defina <code>agent.enabled=true</code> e <code>agent.url</code>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Sentinela Nativense • PWA • © 2025</p>
+  </footer>
+</body>
+</html>

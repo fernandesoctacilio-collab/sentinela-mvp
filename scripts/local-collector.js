@@ -1,0 +1,1 @@
+window.runLocalCollector = ()=>console.log('local collector stub');

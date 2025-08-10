@@ -1,0 +1,272 @@
+{
+  "meta": {
+    "version": "1.0",
+    "updated": "2025-08-10T18:29:07.832402Z",
+    "cities": [
+      "Natividade da Serra",
+      "São Luiz do Paraitinga",
+      "Lagoinha",
+      "Redenção da Serra"
+    ],
+    "disclaimer": "Informações de caráter informativo. Confirme no órgão responsável antes de se deslocar."
+  },
+  "synonyms": {
+    "consulta": [
+      "agendar consulta",
+      "marcar consulta",
+      "ubs",
+      "posto de saúde",
+      "posto central",
+      "unidade vargem grande",
+      "enfermeiro",
+      "médico",
+      "psf"
+    ],
+    "medicamento": [
+      "remédio",
+      "farmácia básica",
+      "remédios",
+      "medicação",
+      "receita"
+    ],
+    "transporte_paciente": [
+      "tfd",
+      "transporte para exame",
+      "ambulância",
+      "carro da saúde",
+      "tratamento fora do domicílio"
+    ],
+    "vereador": [
+      "câmara",
+      "legislador",
+      "parlamentar municipal"
+    ],
+    "prefeito": [
+      "chefe do executivo",
+      "gestor municipal"
+    ],
+    "licitacao": [
+      "pregão",
+      "dispensa",
+      "tomada de preços",
+      "contratação"
+    ]
+  },
+  "intents": [
+    {
+      "id": "consulta_ubs",
+      "patterns": [
+        "consulta",
+        "agendar consulta",
+        "marcar consulta",
+        "ubs",
+        "posto de saúde",
+        "posto central",
+        "unidade vargem grande"
+      ],
+      "answer": "Para agendar consulta em UBS: leve **Cartão SUS**, **documento com foto** e **comprovante de endereço**. Procure a recepção da unidade pela manhã em dias úteis ou fale com o agente comunitário do seu bairro. Casos urgentes são avaliados na triagem de enfermagem.",
+      "city_specific": {
+        "Natividade da Serra": "Unidades principais: **UBS Central** e **UBS Vargem Grande**. Em períodos de maior demanda, chegue cedo para senha e priorização por risco.",
+        "São Luiz do Paraitinga": "Procure sua ESF/UBS de referência conforme bairro.",
+        "Lagoinha": "Atendimento inicial na UBS Central; ESF orienta horários.",
+        "Redenção da Serra": "Atendimento na UBS Central com triagem de enfermagem."
+      },
+      "suggestions": [
+        "Remédios na Farmácia Básica",
+        "Transporte para exames"
+      ]
+    },
+    {
+      "id": "farmacia_basica",
+      "patterns": [
+        "medicamento",
+        "remédio",
+        "farmácia básica",
+        "remédios",
+        "medicação"
+      ],
+      "answer": "A **Farmácia Básica** fornece medicamentos da lista municipal (REMUME). Leve **receita legível** (até 6 meses para medicamentos de uso contínuo), documento com foto e Cartão SUS. Caso falte, peça previsão de reposição e alternativa terapêutica com o médico.",
+      "city_specific": {},
+      "suggestions": [
+        "Como renovar receita?",
+        "Transporte para exames"
+      ]
+    },
+    {
+      "id": "transporte_paciente",
+      "patterns": [
+        "transporte",
+        "tfd",
+        "transporte para exame",
+        "ambulância",
+        "carro da saúde",
+        "tratamento fora do domicílio"
+      ],
+      "answer": "Para **transporte de pacientes**: solicite com **48h de antecedência** (exames/consultas agendadas) levando **comprovante do agendamento**, documento e Cartão SUS. Prioridade para oncologia, hemodiálise, gestantes e urgências.",
+      "city_specific": {
+        "Natividade da Serra": "Faça a solicitação na Secretaria de Saúde ou na sua UBS. Informe **data, hora, local** e se necessita acompanhante."
+      },
+      "suggestions": [
+        "Consulta na UBS",
+        "Exames laboratoriais"
+      ]
+    },
+    {
+      "id": "exames_labs",
+      "patterns": [
+        "exame",
+        "exames",
+        "coleta",
+        "laboratório",
+        "lab"
+      ],
+      "answer": "Exames laboratoriais: a UBS gera a guia e agenda a coleta conforme protocolo local. Leve documento e jejum se necessário. Resultados costumam sair em alguns dias na própria UBS ou portal do laboratório (quando disponível).",
+      "city_specific": {},
+      "suggestions": [
+        "Transporte para exames",
+        "Consulta na UBS"
+      ]
+    },
+    {
+      "id": "vacina",
+      "patterns": [
+        "vacina",
+        "vacinação",
+        "imunização",
+        "carteirinha"
+      ],
+      "answer": "Vacinação segue o **Calendário Nacional**. Leve carteira de vacinação e documento. Em campanhas (gripe, COVID etc.), verifique datas e faixas no posto ou redes oficiais da prefeitura.",
+      "city_specific": {},
+      "suggestions": [
+        "Consulta na UBS",
+        "Farmácia Básica"
+      ]
+    },
+    {
+      "id": "iluminacao_publica",
+      "patterns": [
+        "iluminação",
+        "luz da rua",
+        "poste",
+        "braço de luz",
+        "lâmpada queimada"
+      ],
+      "answer": "Para **iluminação pública**, informe **número do poste** (ou endereço exato) e ponto de referência. Abra protocolo no setor de obras/serviços públicos via telefone, site ou presencialmente.",
+      "city_specific": {},
+      "suggestions": [
+        "Manutenção de estrada rural",
+        "Coleta de lixo"
+      ]
+    },
+    {
+      "id": "estradas_rurais",
+      "patterns": [
+        "estrada",
+        "estradas rurais",
+        "patrol",
+        "manutenção estrada",
+        "cascalho",
+        "ponte"
+      ],
+      "answer": "Para solicitar manutenção de **estrada rural**, informe **trecho/bairro**, pontos críticos (atoleiro, ponte, bueiro), fotos e contato. A programação prioriza linhas de transporte escolar e escoamento agrícola.",
+      "city_specific": {
+        "Natividade da Serra": "Exemplos de trechos citados: Barra, Bairro Alto, Briet, Cachoeira Grande, Favorita, Marmelada, Martins, Monte Alegre, Morro da Pedra, Pachi, Palmeiras, Paraitinga, Perobas, Pouso Altinho, Pouso Alto, Pouso Frio, Remédio, Ribeirão, Rio Manso, Rodrigo Soares, Serra Azul e Vargem Grande."
+      },
+      "suggestions": [
+        "Iluminação pública",
+        "Transporte escolar"
+      ]
+    },
+    {
+      "id": "iptu",
+      "patterns": [
+        "iptu",
+        "tributo",
+        "imposto",
+        "segunda via iptu",
+        "isencao iptu"
+      ],
+      "answer": "Para **segunda via/parcelamento de IPTU**: acesse o portal tributário (quando disponível) ou dirija-se ao setor de tributos da prefeitura com documento e número do cadastro do imóvel. Idosos/baixa renda podem ter isenção conforme lei local.",
+      "city_specific": {},
+      "suggestions": [
+        "Ouvidoria/Protocolo",
+        "Como nasce uma lei municipal?"
+      ]
+    },
+    {
+      "id": "transporte_escolar",
+      "patterns": [
+        "transporte escolar",
+        "ônibus escolar",
+        "roteiro escolar",
+        "cadastro transporte"
+      ],
+      "answer": "O **transporte escolar** é gerido pela educação. Para cadastro: leve documento do aluno, comprovante de matrícula e endereço. Consulte roteiros e pontos com a secretaria.",
+      "city_specific": {},
+      "suggestions": [
+        "Estradas rurais",
+        "Calendário escolar"
+      ]
+    },
+    {
+      "id": "civico_prefeito",
+      "patterns": [
+        "o que é um prefeito",
+        "prefeito",
+        "função do prefeito",
+        "papel do prefeito"
+      ],
+      "answer": "O **Prefeito** é o chefe do Poder Executivo municipal: administra serviços públicos, executa o orçamento, coordena secretarias e sanciona ou veta leis aprovadas pela Câmara.",
+      "city_specific": {},
+      "suggestions": [
+        "Papel do vereador",
+        "Vereador pode criar lei?"
+      ]
+    },
+    {
+      "id": "civico_vereador",
+      "patterns": [
+        "o que é um vereador",
+        "vereador faz o que",
+        "papel do vereador"
+      ],
+      "answer": "O **Vereador** representa a população, **fiscaliza** o Executivo e **legisla** sobre assuntos locais (cria, altera ou revoga leis municipais). Também apresenta indicações e requerimentos cobrando melhorias.",
+      "city_specific": {},
+      "suggestions": [
+        "Como nasce uma lei municipal?",
+        "Cobre seu Vereador"
+      ]
+    },
+    {
+      "id": "civico_pode_criar_lei",
+      "patterns": [
+        "vereador pode criar lei",
+        "quem pode criar lei"
+      ],
+      "answer": "Sim. Vereadores podem **propor projetos de lei** sobre temas de interesse local, respeitando a Constituição e a Lei Orgânica. Algumas matérias são **de iniciativa exclusiva do Prefeito** (como estrutura administrativa e orçamento).",
+      "city_specific": {},
+      "suggestions": [
+        "Papel do vereador",
+        "Papel do prefeito"
+      ]
+    },
+    {
+      "id": "civico_como_vira_lei",
+      "patterns": [
+        "como vira lei",
+        "processo legislativo municipal",
+        "como uma ideia vira lei"
+      ],
+      "answer": "O projeto é apresentado (vereador/Prefeito), passa por comissões (parecer), vai a votação em plenário e, se aprovado, segue para **sanção** ou **veto** do Prefeito. Após sancionado, é publicado e entra em vigor.",
+      "city_specific": {},
+      "suggestions": [
+        "Papel do vereador",
+        "Papel do prefeito"
+      ]
+    }
+  ],
+  "fallback": [
+    "Não tenho essa informação ainda. Posso te direcionar: descreva **o serviço**, **o bairro** e **o que precisa**.",
+    "Tente perguntar de outro jeito. Exemplos: *Agendar consulta*, *Transporte para exames*, *Remédios da Farmácia Básica*, *Vereador pode criar leis?*"
+  ]
+}
